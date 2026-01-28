@@ -39,7 +39,9 @@ pip install -e .
 
 ## Usage
 
-Run the MCP server:
+### Local Development
+
+Run the MCP server locally:
 
 ```bash
 python -m mcpserver
@@ -49,6 +51,14 @@ Or using the console script:
 
 ```bash
 mcp-server
+```
+
+### Using uvx (Recommended)
+
+Run the server directly from GitHub without installation:
+
+```bash
+uvx --from git+https://github.com/nitish1cse/mcp_server_nitish.git mcp-server
 ```
 
 ## Available Tools
