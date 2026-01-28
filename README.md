@@ -61,6 +61,31 @@ Run the server directly from GitHub without installation:
 uvx --from git+https://github.com/nitish1cse/mcp_server_nitish.git mcp-server
 ```
 
+## Claude Desktop Integration
+
+To use this MCP server with Claude Desktop, add the following configuration to your `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "Crypto": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/nitish1cse/mcp_server_nitish.git",
+        "mcp-server"
+      ]
+    }
+  }
+}
+```
+
+The configuration file is typically located at:
+- **macOS/Linux**: `~/.config/Claude/claude_desktop_config.json`
+- **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
+
+After adding the configuration, restart Claude Desktop to enable the Crypto MCP server.
+
 ## Available Tools
 
 ### get_crypto_price
