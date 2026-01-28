@@ -1,0 +1,56 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --------------------
+# Virtual environments
+# --------------------
+.venv/
+venv/
+ENV/
+env/
+
+# --------------------
+# Packaging / build artifacts
+# --------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# NOTE: egg-info should NEVER be committed
+src/*.egg-info/
+src/**/*.egg-info/
+
+# --------------------
+# uv / dependency lock
+# --------------------
+uv.lock
+
+# --------------------
+# macOS
+# --------------------
+.DS_Store
+
+# --------------------
+# Editors / IDEs
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# Misc
+# --------------------
+.python-version
